@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════
    MEDITATION ORB SECTION
    home-meditation-orb.css
-═══════════════════════════════════════════════════ */
+ ═══════════════════════════════════════════════════ */
 
 /* ── Google Fonts ── */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
@@ -12,7 +12,7 @@
 /* ══════════════════════════════════════
    SECTION SHELL
    Main container with dark radial gradient background
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .meditation-orb-section {
   position: relative;
   width: 100%;
@@ -83,7 +83,7 @@
 /* ══════════════════════════════════════
    LAYOUT
    Three‑column grid (left copy / center orb / right steps)
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .meditation-orb-section .container {
   position: relative;
   z-index: 2;
@@ -104,7 +104,7 @@
 
 /* ══════════════════════════════════════
    LEFT COLUMN — COPY & BOTANICAL LEAF
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .meditation-copy {
   padding-right: 32px;
 }
@@ -186,7 +186,7 @@
 
 /* ══════════════════════════════════════
    CENTER — BREATHING ORB & ANIMATIONS
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .orb-center {
   position: relative;
   display: flex;
@@ -424,7 +424,7 @@
 
 /* ══════════════════════════════════════
    RIGHT COLUMN — BREATH STEPS & BUTTON
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .orb-right {
   padding-left: 40px;
   display: flex;
@@ -531,7 +531,7 @@
 
 /* ══════════════════════════════════════
    REVEAL ANIMATIONS (scroll / load)
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 .reveal-left  { animation: revealLeft  0.9s cubic-bezier(.22,.68,0,1.2) both; }
 .reveal       { animation: revealUp    0.9s cubic-bezier(.22,.68,0,1.2) 0.15s both; }
 .reveal-right { animation: revealRight 0.9s cubic-bezier(.22,.68,0,1.2) 0.3s both; }
@@ -551,7 +551,7 @@
 
 /* ══════════════════════════════════════
    RESPONSIVE BREAKPOINTS
-══════════════════════════════════════ */
+ ══════════════════════════════════════ */
 @media (max-width: 960px) {
   .meditation-layout {
     grid-template-columns: 1fr;
@@ -574,7 +574,17 @@
 
 @media (max-width: 600px) {
   .meditation-orb-section .container { padding: 0 20px; }
-  .orb-container { width: 180px; height: 180px; }
-  .breathing-ring { width: 170px; height: 170px; }
-  .orb-number { font-size: 54px; }
+  .orb-container { width: 170px; height: 170px; }
+  .breathing-ring { width: 155px; height: 155px; }
+  .orb-number { font-size: 48px; }
+  .step-item h5 { font-size: 12px; }
+  .step-item small { font-size: 10px; }
+  .btn-start-breathe { padding: 11px 22px; font-size: 12.5px; }
+  .orb-leaf-wrap { bottom: -24px; left: -10px; }
+}
+
+@media (max-width: 400px) {
+  .orb-container { width: 145px; height: 145px; }
+  .breathing-ring { width: 135px; height: 135px; }
+  .orb-number { font-size: 38px; }
 }

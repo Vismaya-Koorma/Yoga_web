@@ -300,13 +300,14 @@
 @media (max-width: 1200px) {
     .exp-layout {
         grid-template-columns: 1fr;
-        gap: 36px;
-    }
-    .exp-slider-arrow {
-        display: none;
+        gap: 40px;
     }
     .exp-left {
+        text-align: center;
         max-width: 100%;
+    }
+    .exp-left .eyebrow {
+        justify-content: center;
     }
     .exp-dest-bridge {
         width: 70%;

@@ -5,7 +5,7 @@
 
 /* ════════════════════════════════════════════
    HERO
-════════════════════════════════════════════ */
+ ════════════════════════════════════════════ */
 .hero-section {
   position: relative; min-height: 100vh;
   display: flex; align-items: center;
@@ -39,7 +39,11 @@
 .particle:nth-child(5){ width:4px;height:4px;left:35%;top:74%;background:rgba(200,146,42,0.5);animation:particleDrift 5.5s 0.9s infinite; }
 .particle:nth-child(6){ width:2px;height:2px;left:18%;top:58%;animation:particleDrift 6.8s 2.2s infinite; }
 
-.hero-content { position:relative; z-index:2; padding-top:115px; padding-bottom:80px; }
+.hero-content { position:relative; z-index:2; padding-top:140px; padding-bottom:80px; }
+
+@media (max-width: 768px) {
+  .hero-content { padding-top: 120px; padding-bottom: 60px; }
+}
 
 .hero-eyebrow {
   font-family: var(--font-body);
@@ -61,8 +65,12 @@
 .hero-desc {
   font-size: 0.82rem; font-weight: 300; line-height: 1.82;
   color: rgba(244,236,224,0.68);
-  max-width: 330px; margin: 20px 0 30px;
+  max-width: 420px; margin: 20px 0 30px;
   animation: fadeInLeft 0.9s 1.2s both;
+}
+
+@media (max-width: 768px) {
+  .hero-desc { font-size: 0.78rem; line-height: 1.7; margin: 15px 0 25px; }
 }
 .hero-btns {
   display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
@@ -122,7 +130,7 @@
 
 /* ════════════════════════════════════════════
    SECTION SEPARATOR
-════════════════════════════════════════════ */
+ ════════════════════════════════════════════ */
 .section-sep {
   height: 1px;
   background: linear-gradient(90deg, transparent 0%, rgba(200,146,42,0.18) 40%, rgba(200,146,42,0.18) 60%, transparent 100%);
@@ -131,7 +139,7 @@
 /* ════════════════════════════════════════════
    JOURNEY / PATH — FULL PREMIUM CSS
    Paste into your main stylesheet
-════════════════════════════════════════════ */
+ ════════════════════════════════════════════ */
 
 /* ── SECTION WRAPPER ── */
 .journey-section {
@@ -670,11 +678,36 @@
 }
 
 /* ── RESPONSIVE BREAKPOINTS ── */
-@media (max-width: 992px) {
-  .journey-left {
-    padding-right: 0;
-    margin-bottom: 40px;
-  }
+@media (max-width: 991px) {
+  .journey-left { padding-right: 0; margin-bottom: 36px; }
+  .hero-scroll-indicator { display: none; }
+  .dest-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
+
+@media (max-width: 767px) {
+  :root { --section-py: 64px; }
+  .hero-h1 { font-size: 2.2rem; }
+  .hero-btns { flex-direction: column; align-items: stretch; gap: 12px; }
+  .hero-btns .btn-primary-sy, .hero-btns .btn-outline-sy { width: 100%; justify-content: center; }
+  .soundscape-btn { display: none; }
+  .dest-img-wrap { height: 180px; }
+  .nl-form { flex-direction: column; }
+  .btn-primary-sy { width: 100%; justify-content: center; }
+  .quote-more { display: none; }
+  .journey-frame { top: 12px; right: 12px; bottom: 12px; left: 12px; }
+  .frame-corner { width: 32px; height: 32px; }
+}
+
+@media (max-width: 480px) {
+  .hero-h1 { font-size: 1.95rem; }
+  .hero-desc { font-size: 0.76rem; }
+  .journey-stats-bar { padding: 16px; flex-direction: column; align-items: stretch; gap: 12px; }
+  .jstat { justify-content: flex-start; text-align: left; border-bottom: 1px solid rgba(212,160,48,0.1); padding-bottom: 12px; }
+  .jstat:last-child { border-bottom: none; padding-bottom: 0; }
+  .jstat-text strong { font-size: 1.15rem; }
+  .jstat-text span { font-size: 0.58rem; letter-spacing: 1.2px; }
+  .jstat-icon { width: 36px; height: 36px; }
+  .jstat-icon svg { width: 18px; height: 18px; }
 }
 
 @media (max-width: 768px) {
@@ -684,18 +717,6 @@
   .journey-svg-wrap {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-  }
-  .journey-stats-bar {
-    flex-wrap: wrap;
-    gap: 18px;
-    padding: 18px;
-  }
-  .jstat {
-    flex: 0 0 calc(50% - 9px);
-    justify-content: flex-start;
-  }
-  .jstat-sep {
-    display: none;
   }
   .journey-features {
     gap: 14px;
@@ -707,16 +728,10 @@
   }
 }
 
-@media (max-width: 480px) {
-  .jstat {
-    flex: 0 0 100%;
-  }
-}
-
 
 /* ════════════════════════════════════════════
    FOOTER
-════════════════════════════════════════════ */
+ ════════════════════════════════════════════ */
 .site-footer {
   background: var(--black-rich); padding: 64px 0 28px; position: relative;
 }
@@ -741,7 +756,11 @@
   font-weight: 400; letter-spacing: 0.38em; color: var(--gold);
   text-transform: uppercase; margin-top: 2px;
 }
-.footer-desc { font-size: 0.74rem; color: var(--text-dim); line-height: 1.8; max-width: 210px; margin-bottom: 20px; }
+.footer-desc { font-size: 0.74rem; color: var(--text-dim); line-height: 1.8; max-width: 240px; margin-bottom: 20px; }
+
+@media (max-width: 768px) {
+  .footer-desc { max-width: 100%; }
+}
 
 .footer-social { display: flex; gap: 9px; }
 .f-social {
@@ -770,24 +789,4 @@
   border-top: 1px solid rgba(200,146,42,0.1);
   margin-top: 44px; padding-top: 20px;
   text-align: center; font-size: 0.64rem; color: var(--text-dim); letter-spacing: 0.07em;
-}
-
-/* ════════════════════════════════════════════
-   RESPONSIVE
-════════════════════════════════════════════ */
-@media (max-width: 991px) {
-  .journey-left { padding-right: 0; margin-bottom: 36px; }
-  .hero-scroll-indicator { display: none; }
-  .dest-top { flex-direction: column; align-items: flex-start; gap: 14px; }
-}
-@media (max-width: 767px) {
-  :root { --section-py: 60px; }
-  .hero-h1 { font-size: 2.4rem; }
-  .hero-btns { flex-direction: column; align-items: flex-start; }
-  .soundscape-btn { display: none; }
-  .dest-img-wrap { height: 180px; }
-  .nl-form { flex-direction: column; }
-  .nl-input { border-right: 1px solid var(--border-subtle); border-bottom: none; }
-  .btn-primary-sy { width: 100%; justify-content: center; }
-  .quote-more { display: none; }
 }

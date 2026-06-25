@@ -20,6 +20,13 @@
   border: 1px solid var(--border-subtle);
   padding: 24px 22px; height: 100%;
   transition: border-color 0.3s, background 0.3s, transform 0.3s;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .stories-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .story-card { padding: 20px 18px; }
+  .story-quote { font-size: 0.75rem; line-height: 1.6; }
 }
 .story-card:hover { border-color: rgba(200,146,42,0.32); background: rgba(24,46,26,0.6); transform: translateY(-4px); }
 

@@ -236,13 +236,21 @@
 }
 
 @media (max-width: 768px) {
+    .dest-section {
+        padding-bottom: 60px;
+    }
+    .dest-header {
+        margin-bottom: 30px;
+        gap: 20px;
+    }
     .dest-grid {
-        grid-template-columns: repeat(5, minmax(160px, 1fr));
-        gap: 10px;
+        grid-template-columns: repeat(5, minmax(180px, 1fr));
+        gap: 12px;
         overflow-x: auto;
-        padding-bottom: 10px;
+        padding-bottom: 15px;
         scrollbar-width: thin;
         scrollbar-color: rgba(199,163,92,.3) transparent;
+        -webkit-overflow-scrolling: touch;
     }
     .dest-grid::-webkit-scrollbar {
         height: 3px;
